@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f8f3" />
+  <title>Producto | LIVINEX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="announcement"><span class="announcement-dot"></span> Línea Nutrideli · Productos Naturlab</div>
+  <header class="navbar"><div class="container navbar-content">
+    <a href="index.html" class="brand"><span class="brand-mark">L</span><span class="brand-copy"><strong>LIVINEX</strong><small>BIENESTAR COTIDIANO</small></span></a>
+    <nav class="nav-links"><a href="index.html#coleccion">Colección</a><a href="index.html#nosotros">Nuestra selección</a><a href="index.html#contacto">Contacto</a></nav>
+    <button id="btnAbrirCarrito" class="cart-btn" aria-label="Abrir carrito"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h2l2.1 11.1a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span>Carrito</span><b id="contadorCarrito" class="cart-badge">0</b></button>
+  </div></header>
+  <main class="container product-page section"><a href="index.html#coleccion" class="back-link">← Volver a la colección</a><div id="detalleProducto" class="product-detail"></div></main>
+  <footer id="contacto" class="footer"><div class="container footer-bottom"><span>© <span id="yearNow"></span> LIVINEX</span><span>Productos de la línea Naturlab · Nutrideli</span><span class="disclaimer">Los suplementos no reemplazan una alimentación balanceada.</span></div></footer>
+  <div id="cartOverlay" class="cart-overlay"></div>
+  <aside id="cartDrawer" class="cart-drawer" aria-hidden="true" aria-label="Carrito de compras">
+    <div class="cart-header"><div><span class="eyebrow">TU SELECCIÓN</span><h3>Tu carrito <span id="contadorDrawer">(0)</span></h3></div><button id="btnCerrarCarrito" class="close-btn" aria-label="Cerrar carrito">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div id="cartFooter" class="cart-footer"><form id="checkoutForm" class="checkout-form">
+      <h4>Datos para tu solicitud</h4>
+      <label>Nombre completo<input type="text" id="clienteNombre" placeholder="¿Cómo te llamas?" autocomplete="name" required /></label>
+      <label>Celular<input type="tel" id="clienteTelefono" placeholder="Tu número de contacto" autocomplete="tel" required /></label>
+      <label>Departamento y municipio<input type="text" id="clienteCiudad" placeholder="Ej. Atlántico, Sabanagrande" required /></label>
+      <label>Dirección de entrega<input type="text" id="clienteDireccion" placeholder="Barrio, calle, casa o apartamento" autocomplete="street-address" required /></label>
+      <label>Medio de pago preferido<select id="clientePago" required><option value="Por confirmar">Por confirmar</option><option value="Nequi">Nequi</option><option value="Bancolombia">Bancolombia</option><option value="Daviplata">Daviplata</option><option value="Contraentrega (sujeto a cobertura)">Contraentrega (sujeto a cobertura)</option></select></label>
+      <div class="cart-summary"><span>Valor de productos y envío</span><strong>Por confirmar</strong><small>Te confirmaremos precio, disponibilidad y costo de envío antes de finalizar.</small></div>
+      <button type="submit" class="btn btn-whatsapp">Enviar solicitud por WhatsApp ↗</button>
+    </form></div>
+  </aside>
+  <script src="js/productos.js"></script><script src="js/app.js"></script><script src="js/producto.js"></script>
+</body>
+</html>

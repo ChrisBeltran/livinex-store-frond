@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f8f3" />
+  <meta name="description" content="Conoce la línea Nutrideli de Naturlab. Explora nuestras referencias de colágeno y solicita información por WhatsApp." />
+  <title>LIVINEX | Colágenos Nutrideli de Naturlab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="announcement"><span class="announcement-dot"></span> Línea Nutrideli · Productos Naturlab <span class="announcement-separator">—</span> Atención personalizada</div>
+
+  <header class="navbar">
+    <div class="container navbar-content">
+      <a href="index.html" class="brand" aria-label="LIVINEX, inicio">
+        <span class="brand-mark">L</span>
+        <span class="brand-copy"><strong>LIVINEX</strong><small>BIENESTAR COTIDIANO</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="mainNav">
+        <a href="#coleccion">Colección</a>
+        <a href="#nosotros">Nuestra selección</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button id="btnAbrirCarrito" class="cart-btn" aria-label="Abrir carrito">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 4h2l2.1 11.1a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+        <span>Carrito</span><b id="contadorCarrito" class="cart-badge">0</b>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span></span> CONOCE LA LÍNEA NUTRIDELI</span>
+          <h1>Pequeños hábitos.<br><em>Bienestar</em> todos los días.</h1>
+          <p>Explora nuestra selección de colágenos Nutrideli de Naturlab. Diferentes fórmulas y sabores para que encuentres la presentación que buscas.</p>
+          <div class="hero-actions">
+            <a href="#coleccion" class="btn btn-primary">Explorar productos <span>↗</span></a>
+            <a href="#nosotros" class="text-link">Conoce nuestra selección</a>
+          </div>
+          <div class="hero-note"><span class="note-icon">✳</span><span>Te ayudamos a resolver tus dudas antes de realizar tu pedido.</span></div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+          <div class="hero-image-card">
+            <span class="image-kicker">NUTRIDELI · 800 g</span>
+            <img src="img/nutrideli-hidrolizado.jpg" alt="Envase Nutrideli con colágeno hidrolizado, 800 gramos" fetchpriority="high" />
+            <span class="image-caption">Colágeno hidrolizado</span>
+          </div>
+          <div class="floating-note"><span>Una selección</span><strong>para tu rutina</strong></div>
+          <span class="visual-sparkle sparkle-a">✳</span><span class="visual-sparkle sparkle-b">✳</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Información de compra">
+      <div class="container trust-items">
+        <div><span class="trust-icon">◇</span><span><strong>Referencias seleccionadas</strong><small>Línea Nutrideli</small></span></div>
+        <div><span class="trust-icon">⌁</span><span><strong>Atención cercana</strong><small>Resolvemos tus consultas</small></span></div>
+        <div><span class="trust-icon">↗</span><span><strong>Envíos por coordinar</strong><small>Consulta cobertura y tarifa</small></span></div>
+      </div>
+    </section>
+
+    <section id="coleccion" class="section collection-section">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">DESCUBRE TU FAVORITO</span><h2>Nuestra colección <em>Nutrideli</em></h2><p>Cuatro referencias para conocer. Selecciona una para ver más detalles.</p></div>
+          <span class="collection-count">04 <small>REFERENCIAS</small></span>
+        </div>
+        <div class="products-grid" id="gridProductos" aria-live="polite"></div>
+        <p class="catalog-note">Los precios, disponibilidad y fotografías definitivas se confirmarán antes de habilitar las ventas.</p>
+      </div>
+    </section>
+
+    <section id="nosotros" class="editorial-section">
+      <div class="container editorial-grid">
+        <div class="editorial-art"><div class="art-circle"></div><div class="art-card"><span>UNA ELECCIÓN INFORMADA</span><strong>Conoce cada<br>presentación.</strong><small>Compara sabores y características.</small></div><span class="art-leaf leaf-one">✳</span><span class="art-leaf leaf-two">✳</span></div>
+        <div class="editorial-copy"><span class="eyebrow">COMPRA CON TRANQUILIDAD</span><h2>Elegir también es parte de <em>cuidarte.</em></h2><p>Queremos que tengas la información necesaria para conocer cada referencia. Revisa sus características, consulta disponibilidad y pregúntanos lo que necesites antes de comprar.</p><ul class="check-list"><li>Información clara de cada presentación.</li><li>Atención personalizada antes de tu pedido.</li><li>Confirmación de precio y envío antes de comprar.</li></ul><a class="btn btn-dark" href="#coleccion">Ver la colección <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section id="preguntas" class="section faq-section">
+      <div class="container faq-layout">
+        <div><span class="eyebrow">TE ACOMPAÑAMOS</span><h2>Preguntas <em>frecuentes</em></h2><p>Si necesitas más información, puedes consultarnos directamente.</p></div>
+        <div class="faq-list">
+          <details><summary>¿Cómo puedo conocer el precio?</summary><p>El precio y la disponibilidad se confirman por WhatsApp antes de formalizar el pedido.</p></details>
+          <details><summary>¿Realizan envíos a otras ciudades?</summary><p>Podemos revisar la cobertura y el costo de envío según tu municipio y dirección.</p></details>
+          <details><summary>¿Cómo hago un pedido?</summary><p>Agrega las referencias que te interesan al carrito y envíanos tu solicitud por WhatsApp para confirmar los detalles.</p></details>
+          <details><summary>¿Los suplementos reemplazan una alimentación balanceada?</summary><p>No. Los suplementos alimenticios no reemplazan una alimentación balanceada ni constituyen diagnóstico o tratamiento médico.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="footer">
+    <div class="container footer-main">
+      <a href="index.html" class="brand brand-footer"><span class="brand-mark">L</span><span class="brand-copy"><strong>LIVINEX</strong><small>BIENESTAR COTIDIANO</small></span></a>
+      <div><strong>¿Tienes alguna pregunta?</strong><p>Estamos para ayudarte a conocer nuestra selección.</p></div>
+      <a class="footer-link" href="#coleccion">Explorar productos ↗</a>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="yearNow"></span> LIVINEX</span><span>Productos de la línea Naturlab · Nutrideli</span><span class="disclaimer">Los suplementos no reemplazan una alimentación balanceada.</span></div>
+  </footer>
+
+  <div id="cartOverlay" class="cart-overlay"></div>
+  <aside id="cartDrawer" class="cart-drawer" aria-hidden="true" aria-label="Carrito de compras">
+    <div class="cart-header"><div><span class="eyebrow">TU SELECCIÓN</span><h3>Tu carrito <span id="contadorDrawer">(0)</span></h3></div><button id="btnCerrarCarrito" class="close-btn" aria-label="Cerrar carrito">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div id="cartFooter" class="cart-footer">
+      <form id="checkoutForm" class="checkout-form">
+        <h4>Datos para tu solicitud</h4>
+        <label>Nombre completo<input type="text" id="clienteNombre" placeholder="¿Cómo te llamas?" autocomplete="name" required /></label>
+        <label>Celular<input type="tel" id="clienteTelefono" placeholder="Tu número de contacto" autocomplete="tel" required /></label>
+        <label>Departamento y municipio<input type="text" id="clienteCiudad" placeholder="Ej. Atlántico, Sabanagrande" required /></label>
+        <label>Dirección de entrega<input type="text" id="clienteDireccion" placeholder="Barrio, calle, casa o apartamento" autocomplete="street-address" required /></label>
+        <label>Medio de pago preferido<select id="clientePago" required><option value="Por confirmar">Por confirmar</option><option value="Nequi">Nequi</option><option value="Bancolombia">Bancolombia</option><option value="Daviplata">Daviplata</option><option value="Contraentrega (sujeto a cobertura)">Contraentrega (sujeto a cobertura)</option></select></label>
+        <div class="cart-summary"><span>Valor de productos y envío</span><strong>Por confirmar</strong><small>Te confirmaremos precio, disponibilidad y costo de envío antes de finalizar.</small></div>
+        <button type="submit" class="btn btn-whatsapp"><span>Enviar solicitud por WhatsApp ↗</span></button>
+      </form>
+    </div>
+  </aside>
+  <script src="js/productos.js"></script><script src="js/app.js"></script>
+</body>
+</html>

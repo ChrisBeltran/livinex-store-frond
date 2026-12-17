@@ -1,0 +1,31 @@
+LIVINEX - REDISEÑO INICIAL
+==========================
+
+Estructura
+- index.html: página principal y catálogo.
+- producto.html: ficha individual para cada referencia (?id=...).
+- css/styles.css: estilos adaptables a celular, tablet y computador.
+- js/productos.js: catálogo, nombres, sabores, imágenes y precios.
+- js/app.js: carrito, menú móvil y solicitud de pedido por WhatsApp.
+- js/producto.js: ficha individual.
+- img/: fotografías y recursos gráficos.
+
+ANTES DE PUBLICAR
+1. Configurar el WhatsApp comercial en js/app.js:
+   const TELEFONO_TIENDA = "57XXXXXXXXXX";
+   Escribir el número real con indicativo de país, solo dígitos, sin + ni espacios.
+2. En js/productos.js, reemplazar `precio: null` por el precio confirmado (número, sin puntos ni símbolos), si ya se va a mostrar precio.
+3. Reemplazar nutrideli-marino.svg, nutrideli-resveratrol.svg y nutrideli-coffee-cream.svg por fotografías oficiales de cada envase. Los SVG actuales son marcadores visuales temporales y dicen expresamente que no son empaques oficiales.
+4. Verificar nombres, sabor, gramaje, ingredientes y demás información contra las etiquetas oficiales de los productos.
+5. Revisar tarifas, cobertura, métodos de pago, disponibilidad y condiciones de contraentrega antes de anunciar esos servicios.
+
+PRECIOS
+Se dejaron sin precio porque no se proporcionó una lista vigente y no se deben reutilizar los precios de referencias distintas del proyecto anterior. El carrito permite preparar la solicitud y avisa que el valor se confirma con el vendedor.
+
+PUBLICAR EN NETLIFY
+- Descomprimir el ZIP.
+- En Netlify, crear un nuevo sitio mediante deploy manual y arrastrar la carpeta que contiene index.html, producto.html, css, js e img.
+- Para cambios posteriores, volver a desplegar la carpeta actualizada.
+
+NOTA
+Este proyecto es una tienda estática: el carrito se guarda en el navegador y el pedido se envía como mensaje a WhatsApp. No procesa pagos, no descuenta inventario y no guarda pedidos en una base de datos.
